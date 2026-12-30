@@ -1,6 +1,6 @@
 {
-  "apkUrl": "https://github.com/Selahzain/earth616-roadmap-updates/releases/download/v1.0.2/earth616-roadmap-1.0.2.apk",
-  "version": "1.0.2",
-  "versionCode": 3,
-  "whatsNew": "Poster fix: cover cache now saves correctly on every phone."
+  "apkUrl": "https://github.com/Selahzain/earth616-roadmap-updates/releases/download/v1.1.0/earth616-roadmap-1.1.0.apk",
+  "version": "1.1.0",
+  "versionCode": 4,
+  "whatsNew": "New Cinema design: your next comic fills the screen. Posters fixed and auto-download."
 }
